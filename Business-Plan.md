@@ -1,4 +1,3 @@
-Welcome to the CS230-Group-7 wiki!
 
 Item 1: Business Plan
 Company Name:

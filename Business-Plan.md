@@ -6,13 +6,13 @@
 
 ### **1. Goals:**
 
-_**- Increase the market share:**_ Our goal is to provide exceptional customer service and strengthening good relations and trust with customers. Gaining more valuable and loyal customers. It’s an essential strategy to soar the annual sales and the revenue of our company. And increasing the sales percentage and revenue helps add value to our goal of increasing market share. 
+_**- Increasing the market share:**_ Our goal is to provide exceptional customer service while strengthening good relations and trust with customers. It’s an essential strategy to soar the annual sales and the revenue of our company. And increasing the sales percentage and revenue helps add value to our goal of increasing market share. 
 
 _**-  Maintaining budgets and profits**_- Profit is the most vital piece of our company. Without it, there’s no reason that we can go further on this business venture. Our goal is to make sure that a good amount of investment has been put into account. Our separate chosen team will regulate the budgeting of the money and make decisions that are relevant for the company.  
 
-_**- Increasing and building community outreach:**_ Our goal is also to build engagement with the community. Our target communities are schools, colleges, and universities. Our company will participate as a sponsor or host to any relevant events in some schools and colleges. Our company also strives to give new internship opportunities for interested students. Not only this we will produce some study essential products with our brand name to distribute around schools and colleges. We will also do workshops to demonstrate our product and spread the word about how our product can revolutionize the education sector. We will promote our products by connecting with social media influencers. Giving them the first-hand look and test our product. This helps us to grow more consumers. 
+_**- Increasing and building community outreach:**_ Our goal is also to build engagement with the community. Our target communities are schools, colleges, and universities. Our company will participate as a sponsor or host to any relevant events in some schools and colleges. Our company also strives to give new internship opportunities for interested students. Not only this, we will produce some study-essential products with our brand name to distribute around schools and colleges. We will also do workshops to demonstrate our products and spread the word about how our product can revolutionize the education sector. We will promote our products by connecting with social media influencers giving them first-hand look and testing our product. 
 
-_**- Focus on quality management:**_ Our company goal is prioritizing quality over quantity. Increasing great customer experiences from our product first depends on the quality of our product and then the service. So, our company will invest in building a great team of managing departments to held accountable for evaluating and troubleshooting any manufacturing error. Our team’s effort will ensure great customer experiences overall. 
+_**- Focus on quality management:**_ Our company's goal is to prioritize quality over quantity. Increasing great customer experiences from our product depends on the quality of our product first, and then the service that we provide. So, our company will invest in building a great team of managing departments to held accountable for evaluating and troubleshooting any manufacturing error. Our team’s effort will ensure great customer experiences overall. 
 
 _**- Encouraging leadership skills for team members:**_ A company is built by an exceptional team effort. Our goal is to encourage leadership quality for the team members. Creating a comfortable environment for team members to put their views and ideas without any hesitation. Promoting the welcoming and appreciating environment for the team members is the prime goal inside our company. 
 
@@ -21,13 +21,13 @@ _**- Inventing new features every year:**_ 75% of our product is driven by softw
 
 ### 2. Where did the idea come from?
 
-- As we all are well aware of how the technology has taken a revolutionary turn in every sector in this world. Every year there are new technologies and ideas emerging to shorten the gap of impossibilities. We were extremely inspired by this growing exodus of ideas in the technology field. This burning desire led us to come up with the idea of changing something in the educational sector. In the educational sector, we observed the need for teachers. How teacher has tons of projects and assignments to grade on time which sometimes become too much chaotic to handle. Time is the most valuable thing in this world. We identify this need for improvement in the educational sector. So, this is where our idea of inventing a robot grader commenced.
+- As we all are well aware of how technology has taken a revolutionary turn in every sector in this world, there are new technologies and ideas emerging to shorten the gap of impossibilities every year. We were extremely inspired by this growing exodus of ideas in the technology field. This burning desire led us to come up with the idea of changing something in the educational sector. In the educational sector, we observed the need for teachers to manage their time, and handle the chaos created by numerous amount of projects and assignments to be graded. Time is the most valuable thing in this world, so we identified this need for improvement in the educational sector and worked on the idea of inventing a robot grader.
 
  ### 3. What are the purpose, values, and mission?
 
 - Our purpose is to transform the educational sector by changing the way of traditional grading system into a tech-oriented efficiently effective method. 
 We add value to time and efficiency more than anything. 
-Our mission is to provide
+Our mission is to save time and efficiency for teachers to plan better courses for their students, which will ultimately allow the students to learn better in a timely fashion.
 
 ## How can our product change the future of the educational sector?
 

@@ -19,7 +19,7 @@ _**- Encouraging leadership skills for team members:**_ A company is built by an
 _**- Inventing new features every year:**_ 75% of our product is driven by software. Our company will invent and update new features in the product that will ease product usage. This is the major commitment of our company. We will work hard throughout each year to come with great updates for our product which will revolutionize customers' experience. 
 
 
-###**2. Where did the idea come from?**
+###2. Where did the idea come from?
 
 - As we all are well aware of how the technology has taken a revolutionary turn in every sector in this world. Every year there are new technologies and ideas emerging to shorten the gap of impossibilities. We were extremely inspired by this growing exodus of ideas in the technology field. This burning desire led us to come up with the idea of changing something in the educational sector. In the educational sector, we observed the need for teachers. How teacher has tons of projects and assignments to grade on time which sometimes become too much chaotic to handle. Time is the most valuable thing in this world. We identify this need for improvement in the educational sector. So, this is where our idea of inventing a robot grader commenced.
 

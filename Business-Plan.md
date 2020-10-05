@@ -1,6 +1,6 @@
 # **Item 1: Business Plan**
 
-## **A. Company Name:** Immersion Robot Grader Incorporated
+## **A. Company Name:** ## **Immersion Robot Grader Incorporated**
 
 ## **B. Long Term vision Statement:**
 

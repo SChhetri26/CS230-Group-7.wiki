@@ -45,12 +45,11 @@ Our mission is to provide
 
 - The only version of robot grader that has ever been introduced today is a “Robo essay grader” which is not very efficient and cannot be relied upon completely. What our version of Robot does is that one can manually set up the grading criteria on the robot screen. It will have several options on the screen that one can input in order to grade. It can scan the physical paper as well as virtual assignments and grades them faster in an efficient way. If a teacher takes 2 hours to grade the paper, then our Robot grader can grade it within 10 minutes. Millions of testing and evaluations on this product have been conducted already with zero error recorded. That’s why our product is a different taste to this world and is a future of education.
 
-**## C.External opportunities that exist**
+## C.External opportunities that exist
 
 
-****## D. Teams:****
+## D. Teams:
 
+## E. Strategy:
 
-****## E. Strategy:****
-
-****## F. Slogan:****
+## F. Slogan:

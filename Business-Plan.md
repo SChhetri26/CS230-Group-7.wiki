@@ -48,9 +48,9 @@ Our mission is to provide
 **## C.External opportunities that exist**
 
 
-**## D. Teams:**
+****## D. Teams:****
 
 
-**## E. Strategy:**
+****## E. Strategy:****
 
-**## F. Slogan:**
+****## F. Slogan:****

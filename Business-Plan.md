@@ -1,24 +1,56 @@
+# **Item 1: Business Plan**
 
-Item 1: Business Plan
-Company Name:
-Immersion Robot Grader Incorporated
+## **A. Company Name:** Immersion Robot Grader Incorporated
 
-Long Term vision Statement:
-1. Goals:      
-	Collaborate with Schools and Community Colleges within three months.
-	In one year, collaborate with Universities.
-	In two years, develop a small version of the Magic Robot Grader that can be personalized by each professor and be easily portable.
-	In three years, earn a revenue of $ 800,000.
+## **B. Long Term vision Statement:**
 
+### **1. Goals:**
 
+_**- Increase the market share:**_ Our goal is to provide exceptional customer service and strengthening good relations and trust with customers. Gaining more valuable and loyal customers. It’s an essential strategy to soar the annual sales and the revenue of our company. And increasing the sales percentage and revenue helps add value to our goal of increasing market share. 
 
-2. We got the idea of Magic Robot Grader from seeing professors taking a lot of time to grade their work.
+_**-  Maintaining budgets and profits**_- Profit is the most vital piece of our company. Without it, there’s no reason that we can go further on this business venture. Our goal is to make sure that a good amount of investment has been put into account. Our separate chosen team will regulate the budgeting of the money and make decisions that are relevant for the company.  
 
+_**- Increasing and building community outreach:**_ Our goal is also to build engagement with the community. Our target communities are schools, colleges, and universities. Our company will participate as a sponsor or host to any relevant events in some schools and colleges. Our company also strives to give new internship opportunities for interested students. Not only this we will produce some study essential products with our brand name to distribute around schools and colleges. We will also do workshops to demonstrate our product and spread the word about how our product can revolutionize the education sector. We will promote our products by connecting with social media influencers. Giving them the first-hand look and test our product. This helps us to grow more consumers. 
 
-3. Immersion Robot Grader Incorporated works to ease the life of educators by grading the students’ works in a faster and efficient way. We value everybody’s time, so we created this Magic Robot Grader so that the valuable time of teachers is spent in planning better courses for students and teaching them. 
+_**- Focus on quality management:**_ Our company goal is prioritizing quality over quantity. Increasing great customer experiences from our product first depends on the quality of our product and then the service. So, our company will invest in building a great team of managing departments to held accountable for evaluating and troubleshooting any manufacturing error. Our team’s effort will ensure great customer experiences overall. 
 
-External Opportunities that Exist:
+_**- Encouraging leadership skills for team members:**_ A company is built by an exceptional team effort. Our goal is to encourage leadership quality for the team members. Creating a comfortable environment for team members to put their views and ideas without any hesitation. Promoting the welcoming and appreciating environment for the team members is the prime goal inside our company. 
 
+_**- Inventing new features every year:**_ 75% of our product is driven by software. Our company will invent and update new features in the product that will ease product usage. This is the major commitment of our company. We will work hard throughout each year to come with great updates for our product which will revolutionize customers' experience. 
 
 
-Teams:
+**## 2. Where did the idea come from?**
+
+- As we all are well aware of how the technology has taken a revolutionary turn in every sector in this world. Every year there are new technologies and ideas emerging to shorten the gap of impossibilities. We were extremely inspired by this growing exodus of ideas in the technology field. This burning desire led us to come up with the idea of changing something in the educational sector. In the educational sector, we observed the need for teachers. How teacher has tons of projects and assignments to grade on time which sometimes become too much chaotic to handle. Time is the most valuable thing in this world. We identify this need for improvement in the educational sector. So, this is where our idea of inventing a robot grader commenced.
+
+## 3. What are the purpose, values, and mission?
+
+- Our purpose is to transform the educational sector by changing the way of traditional grading system into a tech-oriented efficiently effective method. 
+We add value to time and efficiency more than anything. 
+Our mission is to provide
+
+## How can our product change the future of the educational sector?
+
+- Our product is a commencement of a new horizon in the educational sector. This product will minimize the time it takes a teacher to grade the assignment of a large number of students. Not only it reduces the time by 100 folds, but it also works in a most efficiently effective way having zero error in the process. The efficiency with which this product function is indescribable. Such kind of technology has never been invented in this world. By all means, this product is meant to change the traditional way of the grading system and definitely is a revolutionary moment for the educational sector. 
+
+## What makes our belief and passion for this product stand strong?
+
+- It all started with a burning desire of making an impact and meeting the needs of the world. But passion and belief for this product took a toll when we started building the product. It turned out way more perfectly than we expected it to be. It was all because of the exceptional team effort that was invested upon it. The outcome of our product was the motivation factor for us that made our belief and passion grow stronger than ever. 
+
+## What is our expectation in the next 5 years?
+
+- Our expectation is pretty straight forward. We are expecting our company to grow maximum shareholding values with earning a maximum of loyal consumers around the world. Creating an exceptional updated version and features of a robot grader. Making our product available globally in each and every part of the world.
+
+## What makes our product different from others?
+
+- The only version of robot grader that has ever been introduced today is a “Robo essay grader” which is not very efficient and cannot be relied upon completely. What our version of Robot does is that one can manually set up the grading criteria on the robot screen. It will have several options on the screen that one can input in order to grade. It can scan the physical paper as well as virtual assignments and grades them faster in an efficient way. If a teacher takes 2 hours to grade the paper, then our Robot grader can grade it within 10 minutes. Millions of testing and evaluations on this product have been conducted already with zero error recorded. That’s why our product is a different taste to this world and is a future of education.
+
+**## C.External opportunities that exist**
+
+
+**## D. Teams:**
+
+
+**## E. Strategy:**
+
+**## F. Slogan:**

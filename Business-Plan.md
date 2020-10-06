@@ -57,7 +57,7 @@ www.babylon-software.com
 ## D. Teams
 
 **Sadhana Chhetri**
-![](https://github.com/SChhetri26/CS230-Group-7/blob/master/IMG-5274.JPG)
+![](https://github.com/SChhetri26/CS230-Group-7/blob/ad1b5340ba22422bac9783d988b2e06bae5fa019/IMG-5274.JPG)
 Sadhana Chhetri is the co-founder of Immersion Robot Grader Incorporated. She is also the CEO of the company, who was a teacher in a Middle School for 6 years. As a teacher, she reshaped the methods of instructions to gather the students' academic needs. She had the idea of Magic Robot Grader when she had to conduct tests, provide assignments, and grade these academic works as well. Grading is a tiring job though worthwhile- Sadhana wanted to develop something that would be programmable to fit the requirements of any instructor to meet their prerequisites for academic writing and would grade the students' work in very less time while being very accurate. 
 
 ## E. Strategy

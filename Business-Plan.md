@@ -47,17 +47,22 @@ Our mission is to save time and efficiency for teachers to plan better courses f
 
 ## C.External opportunities that exist
 
-We will ensure the success of our innovation by collaborating with companies like Grammarly, Inc. to ensure that our Magic Robot Grader will provide optimum accuracy on Natural Language Processing while confirming the correct grammar on the academic writings being evaluated. With Grammarly, Inc.we will also be using Machine Learning to develop an interface for educators that they can personalize to their optimum needs.
+- We will ensure the success of our innovation by collaborating with companies like Grammarly, Inc. to ensure that our Magic Robot Grader will provide optimum accuracy on Natural Language Processing while confirming the correct grammar on the academic writings being evaluated. With Grammarly, Inc.we will also be using Machine Learning to develop an interface for educators that they can personalize to their optimum needs.
 www.grammarly.com
 
-We also plan to bring Babylon Software.com on board with our Global Language Robot Grader, which we plan to develop in the coming years. Babylon and Immersion Inc. will work together to improve the capacity of Magic Robot Grader to interpret other global languages apart from English. 
+- We also plan to bring Babylon Software.com on board with our Global Language Robot Grader, which we plan to develop in the coming years. Babylon and Immersion Inc. will work together to improve the capacity of Magic Robot Grader to interpret other global languages apart from English. 
 www.babylon-software.com
 ***
  
 ## D. Teams
 
+**Sadhana Chhetri**
+Sadhana Chhetri is the co-founder of Immersion Robot Grader Incorporated. She is also the CEO of the company, who was a teacher in a Middle School for 6 years. As a teacher, she reshaped the methods of instructions to gather the students' academic needs. She had the idea of Magic Robot Grader when she had to conduct tests, provide assignments, and grade these academic works as well. Grading is a tiring job though worthwhile- Sadhana wanted to develop something that would be programmable to fit the requirements of any instructor to meet their prerequisites for academic writing and would grade the students' work in very less time while being very accurate. 
+
 ## E. Strategy
 
 ## F. Slogan
 Unshackled From the Daunting Task of Grading a Zillion Papers 
+***
+
 ***

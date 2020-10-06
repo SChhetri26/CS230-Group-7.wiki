@@ -47,9 +47,15 @@ Our mission is to save time and efficiency for teachers to plan better courses f
 
 ## C.External opportunities that exist
 
+We will ensure the success of our innovation by collaborating with companies like Grammarly, Inc. to ensure that our Magic Robot Grader will provide optimum accuracy on Natural Language Processing while confirming the correct grammar on the academic writings being evaluated. With Grammarly, Inc.we will also be using Machine Learning to develop an interface for educators that they can personalize to their optimum needs.
+Website of Grammarly, Inc. www.grammarly.com
+***
+ 
+
 
 ## D. Teams:
 
 ## E. Strategy:
 
 ## F. Slogan:
+***

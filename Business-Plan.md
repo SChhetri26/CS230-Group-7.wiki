@@ -14,7 +14,7 @@ _**- Increasing and building community outreach:**_ Our goal is also to build en
 
 _**- Focus on quality management:**_ Our company's goal is to prioritize quality over quantity. Increasing great customer experiences from our product depends on the quality of our product first, and then the service that we provide. So, our company will invest in building a great team of managing departments to held accountable for evaluating and troubleshooting any manufacturing error. Our team’s effort will ensure great customer experiences overall. 
 
-_**- Encouraging leadership skills for team members:**_ A company is built by an exceptional team effort. Our goal is to encourage leadership quality for the team members. Creating a comfortable environment for team members to put their views and ideas without any hesitation. Promoting the welcoming and appreciating environment for the team members is the prime goal inside our company. 
+_**- Encouraging leadership skills for team members:**_ A company is built by an exceptional team effort. Our goal is to encourage leadership quality for the team members. Creating a comfortable environment for team members to put their views and ideas without any hesitation. Promoting a welcoming and appreciating environment for the team members is the prime goal inside our company. 
 
 _**- Inventing new features every year:**_ 75% of our product is driven by software. Our company will invent and update new features in the product that will ease product usage. This is the major commitment of our company. We will work hard throughout each year to come with great updates for our product which will revolutionize customers' experience. 
 
@@ -43,7 +43,7 @@ Our mission is to save time and efficiency for teachers to plan better courses f
 
 ## What makes our product different from others?
 
-- The only version of robot grader that has ever been introduced today is a “Robo essay grader” which is not very efficient and cannot be relied upon completely. What our version of Robot does is that one can manually set up the grading criteria on the robot screen. It will have several options on the screen that one can input in order to grade. It can scan the physical paper as well as virtual assignments and grades them faster in an efficient way. If a teacher takes 2 hours to grade the paper, then our Robot grader can grade it within 10 minutes. Millions of testing and evaluations on this product have been conducted already with zero error recorded. That’s why our product is a different taste to this world and is a future of education.
+- The only version of robot grader that has ever been introduced today is a “Robo essay grader” which is not very efficient and cannot be relied upon completely. What our version of Robot does is that one can manually set up the grading criteria on the robot screen. It will have several options on the screen that one can input in order to grade. It can scan the physical paper as well as virtual assignments and grades them faster in an efficient way. If a teacher takes 2 hours to grade the paper, then our Robot grader can grade it within 10 minutes. Millions of testing and evaluations on this product have been conducted already with zero error recorded. That’s why our product is a different taste to this world and is the future of education.
 
 ## C.External opportunities that exist
 
@@ -57,7 +57,7 @@ www.babylon-software.com
 ## D. Teams
 **Manisha Yonjan**
 
-Manisha Yonjan is the founder of Immersion Robot Grader Incorporated and she is currently pursuing her career as a student in Bachelors in Computer Science in East Bay University at Hayward. She is very much into Computer Science that she spends almost all her day learning new coding languages along with getting information about how computer languages and machines work. She believes she can contribute in the field of computer science in the future after she attains her degree from her university. Her robot grading machine has been a huge success making every professor’s dream come true; the robot grader does not take even half of the time what humans would take to grade. Her company has been a huge success.
+Manisha Yonjan is the founder of Immersion Robot Grader Incorporated and she is currently pursuing her career as a student in Bachelors in Computer Science at East Bay University at Hayward. She is very much into Computer Science that she spends almost all her day learning new coding languages along with getting information about how computer languages and machines work. She believes she can contribute to the field of computer science in the future after she attains her degree from her university. Her robot grading machine has been a huge success making every professor’s dream come true; the robot grader does not take even half of the time what humans would take to grade. Her company has been a huge success.
 
 **Sadhana Chhetri**
 

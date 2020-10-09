@@ -1,3 +1,7 @@
+
+***
+
+***
 # **Item 1: Business Plan**
 
 ## **A. Company Name:** Immersion Robot Grader Incorporated
@@ -68,33 +72,33 @@ Sadhana Chhetri is the co-founder of Immersion Robot Grader Incorporated. She is
 ### objectives:
 **1.	Improving customer satisfaction**
 ### Key Results: 
-•	Getting 1000 or above survey responses from customers.
-•	Conducting interview of 100 customers per month and get feedbacks from them.
-•	Connect with the 100 churned customers per month via phone or email.
-•	Make 15 plans of action to implement next quarter. 
+- Getting 1000 or above survey responses from customers.
+- Conducting interview of 100 customers per month and get feedbacks from them.
+- Connect with the 100 churned customers per month via phone or email.
+- Make 15 plans of action to implement next quarter. 
 **2.	Build great employees’ engagement and the working environment.  **
 ### Key Results:
-•	Conduct motivational events and fun activities every last Friday of the month.
-•	Interview 50 employees to get the idea on needs for improving the work environment.
-•	Completing employee pulse check every week and targeting to achieve average of 7+ score.
-•	Promoting celebration and appreciation upon any small success or fulfillment within work. 
+- Conduct motivational events and fun activities every last Friday of the month.
+- Interview 50 employees to get the idea on needs for improving the work environment.
+- Completing employee pulse check every week and targeting to achieve average of 7+ score.
+- Promoting celebration and appreciation upon any small success or fulfillment within work. 
 **3.	Increasing the diversification on marketing.**
 ### Key Results:
-•	Conducting workshop on 20 schools or colleges every 3 months.
-•	Publish 100 new blogs about the product every month.
-•	Conduct the product review via 20 YouTube and Instagram influencers combined who have above 1 million subscribers.
-•	Hosting or sponsoring at least 2 important events each year.
+- Conducting workshop on 20 schools or colleges every 3 months.
+- Publish 100 new blogs about the product every month.
+- Conduct the product review via 20 YouTube and Instagram influencers combined who have above 1 million subscribers.
+-Hosting or sponsoring at least 2 important events each year.
 **4.	Increasing the revenue of our company**
 ### Key Results: 
-•	Achieve the quarterly revenue of $3000000.
-•	Launch the new version or features of the product every last month of the year. 
-•	Decreasing churn to less than 4% by increasing customer success.
-•	Increasing the profit margin to 20%.
+- Achieve the quarterly revenue of $3000000.
+- Launch the new version or features of the product every last month of the year. 
+- Decreasing churn to less than 4% by increasing customer success.
+- Increasing the profit margin to 20%.
 **5.	Increasing market share by 7%.**
 ### Key Results:
-•	Hire 40 more highly experienced employees on the product analysis department.
-•	Offering 30% discount on the new product for the first 30 days. 
-•	Increasing the advertising budget by 20%. 
+- Hire 40 more highly experienced employees on the product analysis department.
+- Offering 30% discount on the new product for the first 30 days. 
+- Increasing the advertising budget by 20%. 
 
 
 

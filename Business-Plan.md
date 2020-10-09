@@ -78,7 +78,7 @@ Sadhana Chhetri is the co-founder of Immersion Robot Grader Incorporated. She is
 - Connect with the 100 churned customers per month via phone or email.
 - Make 15 plans of action to implement next quarter. 
 
-**2.	Build great employees’ engagement and the working environment.  **
+**2.	Build great employees’ engagement and the working environment.**
 
 ### Key Results:
 - Conduct motivational events and fun activities every last Friday of the month.

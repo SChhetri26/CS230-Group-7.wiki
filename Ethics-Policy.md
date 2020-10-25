@@ -6,8 +6,12 @@ We value integrity and honesty as one of the most important cores of our company
 
 ## 2. Compliance with Laws, Rules, and Regulations
 Our company knows that we have to serve our law-abiding customers because of which we have to be compliant with the law of certain areas where we serve. Laws, Rules, and Regulations are always changing, so we always strive to abide by any new changes as fast as possible to our best capacity.
+
 ## 3. Competence and Accountability
+We want to ensure that our employees strive to give our customers the best products and services in the market. Our employees and team members are highly qualified personnel having a passion for augmenting the robots as customers desire. We allow our employees to upskill their knowledge and expertise by providing them training that allows them to be competent enough. Each employee is expected to achieve certain levels of outcome and report on their progress and performance that will be contemplated by peers and other members of the company.
+
 ## 4. Corporate Opportunities
+
 ## 5. Protection and Use of Company Assets
 ## 6. Right to Your Private Data
  

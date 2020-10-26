@@ -13,7 +13,10 @@ We want to ensure that our employees strive to give our customers the best produ
 ## 4. Corporate Opportunities
 
 ## 5. Protection and Use of Company Assets
+We are confident about the fact that the employees of our companies strive to protect the company's assets. To make sure that the assets of the company are safe, employees have to go through training and be bound by legal documents. Our employees are discouraged to misuse the assets of the companies in any way.
+
 ## 6. Right to Your Private Data
+Every employee is entitled to their private data including their private belongings. No employee shall be harassed or discriminated against for trying to protect their privacy. However, the company's assets that the employees use for work do not fall under the private data of employees.
  
 # Board  
 

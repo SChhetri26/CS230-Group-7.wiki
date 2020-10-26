@@ -20,7 +20,11 @@ Every employee is entitled to their private data including their private belongi
  
 # Board  
 
-## 1. Jack Dorsey, CEO of Twitter and Square
-Jack Dorsey is the CEO and founder of Twitter and Square. Twitter is a social networking website where users can interact with each other using tweets, digital media, etc. Square is a mobile payment processing application by reading credit cards on a "square" device. Jack Dorsey would be a great asset to our company because he could provide insights into how to guarantee the inclusivity of employees in the most impactful decisions that the company makes. Dorsey has been a great leader of two successful tech companies by  
-## 2. Melonee Wise, CEO of Unbounded Robotics
-## 3. Timnit Gebru, Ethical AI Movement Leader in Google
+## 1. Jack Dorsey
+Jack Dorsey is the CEO and founder of Twitter and Square. Twitter is a social networking website where users can interact with each other using tweets, digital media, etc. Square is a mobile payment processing application by reading credit cards on a "square" device. Jack Dorsey would be a great asset to our company because he could provide insights into how to guarantee the inclusivity of employees in the most impactful decisions that the company makes. Dorsey has been a great leader of two successful tech companies by having the employees engaged in the decision-making process. As a startup, our company would see some success with the visionary leadership of Jack Dorsey.   
+
+## 2. Melonee Wise
+Melonee Wise is the co-founder and CEO of Fetch Robotics. Her research work in creating hardware and software to use in robotics will be one of the most important influences in further advancing our Magic Robot Grader. She has also worked with Artificial Intelligence in the field of Robotics and helped develop products like a mobile manipulator and an autonomous mobile cart. Our Magic Robot Grader uses AI to grade the works of students, Wise's involvement with our company could mean that our robot will be fully autonomous and far more efficient than the other graders in the market.
+
+## 3. Timnit Gebru
+Timnit Gebru is a scientist and a leader of Ethical Artificial Intelligence at Google. 

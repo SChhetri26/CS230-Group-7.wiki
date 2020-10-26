@@ -20,6 +20,7 @@ Every employee is entitled to their private data including their private belongi
  
 # Board  
 
-## 1. Jack Dorsey, CEO of Twitter
+## 1. Jack Dorsey, CEO of Twitter and Square
+
 ## 2. Melonee Wise, CEO of Unbounded Robotics
 ## 3. Timnit Gebru, Ethical AI Movement Leader in Google

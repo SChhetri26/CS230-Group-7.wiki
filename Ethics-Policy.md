@@ -21,6 +21,6 @@ Every employee is entitled to their private data including their private belongi
 # Board  
 
 ## 1. Jack Dorsey, CEO of Twitter and Square
-
+Jack Dorsey is the CEO and founder of Twitter and Square. Twitter is a social networking website where users can interact with each other using tweets, digital media, etc. Square is a mobile payment processing application by reading credit cards on a "square" device. Jack Dorsey would be a great asset to our company because he could provide insights into how to guarantee the inclusivity of employees in the most impactful decisions that the company makes. Dorsey has been a great leader of two successful tech companies by  
 ## 2. Melonee Wise, CEO of Unbounded Robotics
 ## 3. Timnit Gebru, Ethical AI Movement Leader in Google

@@ -1,5 +1,10 @@
-Item 4 : Experimentation & Priorities
-A. Experimentation (to test OKRs of Strategry)
+# Item 4 : Experimentation & Priorities
+
+## A. Experimentation (to test OKRs of Strategy)
+
 - First experiment: Since online marketing has been the most powerful tool to reach a broader audience, so we will be increasing our advertising budget by 20% to see more customer's conversion. This comprise of launching the online ad campaign in various platforms and also sponsoring our product to influencer for the product review. Launching the ads on various platforms like youtube, google, instagram, linked in etc. Our team will research about the influencers present in various platforms related to our product aim. We aim to choose influencers who are the professional educators or any institute channel who have more than 50,000 group of people as a followers and has a good engagement rate. We are hopeful that this ensures a good amount of conversion rate as well as a broader reach to the audience. We are going to choose 15 influencers every quarter of the year to have our product tested and reviewed.
-- Second experiment:   
-B. Priorities- Give which experiment/hypothesis you will test first --as it is a high priority
+
+- Second experiment: Along with the launch of the product, it is also very essential for us as a company to know how our product is leaving impression on people. For this we will be conducting survey through email who have purchased our product. Our goal is to collect 1000 or above responses from people every month. This will give us further insight on what they feel about our product and how we can take their response into account to improve our approach for next quarter or year. In the same way, our team will also work on removing the rate of churned customers. Through email or by phone our professional team will try to get in touch with those customers to increase the retaining rate. Our plan includes of connecting with 100 of churned customers via email or phone every month. And reviewing the result of this task at the end of the quarter and making further plans for the next quarter. In overall, we have expected this experiment to build the customer satisfaction in great deal.    
+
+- Third experiment: A company's asset 
+## B. Priorities- Give which experiment/hypothesis you will test first --as it is a high priority

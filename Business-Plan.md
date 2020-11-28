@@ -14,7 +14,7 @@ _**- Increasing the market share:**_ Our goal is to provide exceptional customer
 
 _**-  Maintaining budgets and profits**_- Profit is the most vital piece of our company. Without it, there’s no reason that we can go further on this business venture. Our goal is to make sure that a good amount of investment has been put into account. Our separate chosen team will regulate the budgeting of the money and make decisions that are relevant for the company.  
 
-_**- Increasing and building community outreach:**_ Our goal is also to build engagement with the community. Our target communities are schools, colleges, and universities. Our company will participate as a sponsor or host to any relevant events in some schools and colleges. Our company also strives to give new internship opportunities for interested students. Not only this, we will produce some study-essential products with our brand name to distribute around schools and colleges. We will also do workshops to demonstrate our products and spread the word about how our product can revolutionize the education sector. We will promote our products by connecting with social media influencers giving them first-hand look and testing our product. 
+_**- Increasing and building community outreach:**_ Our goal is also to build engagement with the community. Our target communities are schools, colleges, and universities. We will do workshops to demonstrate our products and spread the word about how our product can revolutionize the education sector. Moreover, We will also promote our products by connecting with social media influencers giving them first-hand look and testing our product. 
 
 _**- Focus on quality management:**_ Our company's goal is to prioritize quality over quantity. Increasing great customer experiences from our product depends on the quality of our product first, and then the service that we provide. So, our company will invest in building a great team of managing departments to held accountable for evaluating and troubleshooting any manufacturing error. Our team’s effort will ensure great customer experiences overall. 
 
@@ -39,7 +39,7 @@ Our mission is to save time and efficiency for teachers to plan better courses f
 
 ## What makes our belief and passion for this product stand strong?
 
-- It all started with a burning desire of making an impact and meeting the needs of the world. But passion and belief for this product took a toll when we started building the product. It turned out way more perfectly than we expected it to be. It was all because of the exceptional team effort that was invested upon it. The outcome of our product was the motivation factor for us that made our belief and passion grow stronger than ever. 
+- It all started with a burning desire of making an impact and meeting the needs of the world. But passion and belief for this product took a toll when we actually started building the product. It turned out way more perfectly than we expected it to be. It was all because of the exceptional team effort that was invested upon it. The outcome of our product was the motivation factor for us that made our belief and passion grow stronger than ever. 
 
 ## What is our expectation in the next 5 years?
 

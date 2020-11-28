@@ -11,6 +11,7 @@ Our company knows that we have to serve our law-abiding customers because of whi
 We want to ensure that our employees strive to give our customers the best products and services in the market. Our employees and team members are highly qualified personnel having a passion for augmenting the robots as customers desire. We allow our employees to upskill their knowledge and expertise by providing them training that allows them to be competent enough. Each employee is expected to achieve certain levels of outcome and report on their progress and performance that will be contemplated by peers and other members of the company.
 
 ## 4. Corporate Opportunities
+We believe that everyone involved with our company should be able to know about and make decisions about whether to venture into opportunities with other businesses. We also aim to safeguard the integrity of our company by rejecting any such opportunities from companies that do not have the same ethical values as our own. 
 
 ## 5. Protection and Use of Company Assets
 We are confident about the fact that the employees of our companies strive to protect the company's assets. To make sure that the assets of the company are safe, employees have to go through training and be bound by legal documents. Our employees are discouraged to misuse the assets of the companies in any way.

@@ -112,7 +112,7 @@ Sadhana Chhetri is the co-founder of Immersion Robot Grader Incorporated. She is
 
 
 ## F. Slogan
-Unshackled From the Daunting Task of Grading a Zillion Papers 
+Grading a Million Papers simplified
 ***
 
 ***

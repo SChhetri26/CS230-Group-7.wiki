@@ -95,7 +95,7 @@ Sadhana Chhetri is the co-founder of Immersion Robot Grader Incorporated. She is
 - Conducting workshop on 20 schools or colleges every 3 months.
 - Publish 100 new blogs about the product every month.
 - Conduct the product review via 20 YouTube and Instagram influencers combined who have above 1 million subscribers.
--Hosting or sponsoring at least 2 important events each year.
+- Hosting or sponsoring at least 2 important events each year.
 
 **4.	Increasing the revenue of our company**
 
@@ -112,7 +112,7 @@ Sadhana Chhetri is the co-founder of Immersion Robot Grader Incorporated. She is
 - Offering 30% discount on the new product for the first 30 days. 
 - Increasing the advertising budget by 20%. 
 
-### E-rater engine service provided by ETS (Educational testing service) company is called a Robot essay grader. It has been used in Toefl, and Gre test. This engine checks the grammar, mechanics, style, and various features of the writing and gives feedback. We learned that despite having the quality of grading the essay, it still has some limitations. For example; it can only grade essays and accept virtual essays rather than written ones. As soon as we realize this fact, we stepped into the zone of broadening the potential of our product. It includes grading the essays both virtual as well as written, multiple-choice, and written question answers. We predicted that if these criteria are successfully meet then our product could hold the power to change the educational sector.   
+# E-rater engine service provided by ETS (Educational testing service) company is called a Robot essay grader. It has been used in Toefl, and Gre test. This engine checks the grammar, mechanics, style, and various features of the writing and gives feedback. We learned that despite having the quality of grading the essay, it still has some limitations. For example; it can only grade essays and accept virtual essays rather than written ones. As soon as we realize this fact, we stepped into the zone of broadening the potential of our product. It includes grading the essays both virtual as well as written, multiple-choice, and written question answers. We predicted that if these criteria are successfully meet then our product could hold the power to change the educational sector.   
 
 ## F. Slogan
 Grading a Million Papers Simplified

@@ -63,7 +63,7 @@ www.babylon-software.com
 
 ![Manisha Yonjan](https://github.com/SChhetri26/CS230-Group-7/blob/master/Manisha.PNG)
 
-Manisha Yonjan is the founder of Immersion Robot Grader Incorporated and she is currently pursuing her career as a student in Bachelors in Computer Science at East Bay University at Hayward. She is very much into Computer Science that she spends almost all her day learning new coding languages along with getting information about how computer languages and machines work. She believes she can contribute to the field of computer science in the future after she attains her degree from her university. Her robot grading machine has been a huge success making every professor’s dream come true; the robot grader does not take even half of the time what humans would take to grade. Her company has been a huge success.
+Manisha Yonjan is the founder of Immersion Robot Grader Incorporated. She worked as an assistant professor in computer science while she was in college as she is interested in learning new coding languages along with how computer languages and machines work. As an assistant professor, she wanted to create something which would make grading the students' paper easier and faster so she came up with the idea of Immersion Robot Grading idea. Her robot grading machine is every professor’s dream come true; the robot grader does not take even half of the time what humans would take to grade.
 
 **Sadhana Chhetri**
 
